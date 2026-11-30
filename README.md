@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0013-roman-to-integer) |
+| [0070-climbing-stairs](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0070-climbing-stairs) |
 | [0258-add-digits](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0258-add-digits) |
 | [0367-valid-perfect-square](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0367-valid-perfect-square) |
 | [0412-fizz-buzz](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0412-fizz-buzz) |
@@ -126,4 +127,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0046-permutations](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0047-permutations-ii) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
