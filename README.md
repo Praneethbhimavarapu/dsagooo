@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0041-first-missing-positive](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0041-first-missing-positive) |
 | [0046-permutations](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0047-permutations-ii) |
 | [0088-merge-sorted-array](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0088-merge-sorted-array) |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0013-roman-to-integer) |
+| [0041-first-missing-positive](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0041-first-missing-positive) |
 | [0217-contains-duplicate](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0217-contains-duplicate) |
 | [1512-number-of-good-pairs](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/1512-number-of-good-pairs) |
 | [1695-maximum-erasure-value](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/1695-maximum-erasure-value) |
