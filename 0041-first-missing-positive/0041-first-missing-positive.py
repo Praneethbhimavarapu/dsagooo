@@ -5,20 +5,15 @@ class Solution(object):
         :rtype: int
         """
         nums.sort()
-        for i in range(len(nums)):
-           if  nums[i]<1:
+        k=1
+        for i in nums:
+            if i<k:
                 continue
-           elif nums[i]==1:
-                k=i
-                while k<len(nums)-1:
-                   if nums[k+1] == nums[k] or nums[k+1] == nums[k]+1:
-                        k += 1
-                   else:
-                        break
-                return nums[k]+1
-                
-           else:
-                return 1
-                break  
-        return 1      
+            elif i==k:
+                k+=1
+            else:
+                return k
+                break
+        return k
+                   
 
