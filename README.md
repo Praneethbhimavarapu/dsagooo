@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0217-contains-duplicate) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0697-degree-of-an-array](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0697-degree-of-an-array) |
 | [0912-sort-an-array](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0912-sort-an-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/1512-number-of-good-pairs) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0041-first-missing-positive) |
 | [0217-contains-duplicate](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0217-contains-duplicate) |
+| [0697-degree-of-an-array](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0697-degree-of-an-array) |
 | [1512-number-of-good-pairs](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/1512-number-of-good-pairs) |
 | [1695-maximum-erasure-value](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/1695-maximum-erasure-value) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
