@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0912-sort-an-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/1512-number-of-good-pairs) |
+| [1672-richest-customer-wealth](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/1672-richest-customer-wealth) |
 | [1695-maximum-erasure-value](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/1695-maximum-erasure-value) |
 | [1920-build-array-from-permutation](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/1920-build-array-from-permutation) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0036-valid-sudoku) |
+| [1672-richest-customer-wealth](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/1672-richest-customer-wealth) |
 ## Greedy
 |  |
 | ------- |
