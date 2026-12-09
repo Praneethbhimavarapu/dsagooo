@@ -5,9 +5,7 @@ class Solution(object):
         :rtype: int
         """
         maximum=0
-        for i in range(len(accounts)):
-            k=0
-            for j in range(len(accounts[i])):
-                k+=accounts[i][j]
-                maximum=max(maximum,k)
+        for i in accounts:
+            k=sum(i)
+            maximum=max(k,maximum)
         return maximum
