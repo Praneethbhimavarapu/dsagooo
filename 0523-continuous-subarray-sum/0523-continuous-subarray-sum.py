@@ -7,7 +7,7 @@ class Solution(object):
         """
         remainder_map = {0: -1}
         running_sum = 0
-        for i in xrange(len(nums)):
+        for i in range(len(nums)):
             running_sum += nums[i]
             remainder = running_sum % k
             if remainder in remainder_map:
