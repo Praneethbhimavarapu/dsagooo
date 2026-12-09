@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0283-move-zeroes) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0523-continuous-subarray-sum](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0523-continuous-subarray-sum) |
 | [0697-degree-of-an-array](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0697-degree-of-an-array) |
 | [0912-sort-an-array](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0912-sort-an-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0041-first-missing-positive) |
 | [0217-contains-duplicate](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0217-contains-duplicate) |
+| [0523-continuous-subarray-sum](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0523-continuous-subarray-sum) |
 | [0697-degree-of-an-array](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0697-degree-of-an-array) |
 | [1512-number-of-good-pairs](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/1512-number-of-good-pairs) |
 | [1695-maximum-erasure-value](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/1695-maximum-erasure-value) |
@@ -71,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0523-continuous-subarray-sum](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0523-continuous-subarray-sum) |
 | [1201-ugly-number-iii](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/1201-ugly-number-iii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -191,4 +194,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Prefix Sum
+|  |
+| ------- |
+| [0523-continuous-subarray-sum](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0523-continuous-subarray-sum) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0523-continuous-subarray-sum](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0523-continuous-subarray-sum) |
 <!---LeetCode Topics End-->
