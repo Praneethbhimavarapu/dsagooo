@@ -15,7 +15,6 @@ class Solution(object):
                     return True
             else:
                 remainder_map[remainder] = i
-
         return False
 
         
