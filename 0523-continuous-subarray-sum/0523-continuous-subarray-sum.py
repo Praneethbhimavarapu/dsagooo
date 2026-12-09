@@ -5,17 +5,17 @@ class Solution(object):
         :type k: int
         :rtype: bool
         """
-        prepe=0
-        fre={0:-1}
-        for i in range(len(nums)):
-            prepe+=nums[i]
-            fre_i =prepe % k
-            if fre_i in fre:
-                if i-fre[fre_i]>=2:
+        remainder_map = {0: -1}
+        running_sum = 0
+        for i in xrange(len(nums)):
+            running_sum += nums[i]
+            remainder = running_sum % k
+            if remainder in remainder_map:
+                if i - remainder_map[remainder] > 1:
                     return True
             else:
-                fre[fre_i]=i 
-        return False
+                remainder_map[remainder] = i
 
+        return False
 
         
