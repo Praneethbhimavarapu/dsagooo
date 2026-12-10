@@ -4,10 +4,11 @@ class Solution(object):
         :type prices: List[int]
         :rtype: int
         """
-        buytime=prices[0]
+        minimum=prices[0]
         profit=0
-        for i in range(1,len(prices)):
-            todayprofit=prices[i]-buytime
-            profit=max(todayprofit,profit)
-            buytime=min(buytime,prices[i])
+        for price in prices:
+            if minimum>price:
+                minimum=price
+            elif price-minimum>profit:
+                 profit=price-minimum
         return profit
