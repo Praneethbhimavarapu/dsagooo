@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2778-sum-of-squares-of-special-elements](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/3591-check-if-any-element-has-prime-frequency) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
 |  |
 | ------- |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0912-sort-an-array](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0912-sort-an-array) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Enumeration
 |  |
 | ------- |
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1512-number-of-good-pairs](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/1512-number-of-good-pairs) |
 | [3360-stone-removal-game](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/3360-stone-removal-game) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/3591-check-if-any-element-has-prime-frequency) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
@@ -199,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
 |  |
 | ------- |
