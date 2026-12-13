@@ -4,12 +4,8 @@ class Solution(object):
         :type s: str
         :rtype: str
         """
-        chars = list(s)
-
-        def shift(c, x):
-            return chr(ord(c) + x)
-
-        for i in range(1, len(chars), 2):
-            chars[i] = shift(chars[i - 1], int(chars[i]))
-
-        return "".join(chars)
+        k= list(s)
+        for i in range(len(s)-1):
+            if s[i].isalpha() and s[i+1].isdigit():
+                k[i+1]=chr(ord(s[i])+int(s[i+1]))
+        return "".join(k)
