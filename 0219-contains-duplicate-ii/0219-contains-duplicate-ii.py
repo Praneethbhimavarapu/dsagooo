@@ -6,8 +6,8 @@ class Solution(object):
         :rtype: bool
         """
         seen = {}
-        for i, num in enumerate(nums):
-            if num in seen and i - seen[num] <= k:
+        for i in range(len(nums)):
+            if nums[i] in seen and i - seen[nums[i]] <= k:
                 return True
-            seen[num] = i
+            seen[nums[i]] = i
         return False
