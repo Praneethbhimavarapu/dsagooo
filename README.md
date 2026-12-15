@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0162-find-peak-element](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0162-find-peak-element) |
 | [0217-contains-duplicate](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0283-move-zeroes) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0041-first-missing-positive) |
 | [0217-contains-duplicate](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0219-contains-duplicate-ii) |
 | [0523-continuous-subarray-sum](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0523-continuous-subarray-sum) |
 | [0697-degree-of-an-array](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0697-degree-of-an-array) |
 | [1512-number-of-good-pairs](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/1512-number-of-good-pairs) |
@@ -151,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0219-contains-duplicate-ii](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0219-contains-duplicate-ii) |
 | [1695-maximum-erasure-value](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/1695-maximum-erasure-value) |
 ## Backtracking
 |  |
