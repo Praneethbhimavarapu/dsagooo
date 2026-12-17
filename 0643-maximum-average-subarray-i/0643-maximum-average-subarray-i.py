@@ -5,9 +5,10 @@ class Solution(object):
         :type k: int
         :rtype: float
         """
-        curr=sum(nums[:k]) 
-        final=curr
+        curr=sum(nums[:k])
+        maxs=curr
         for i in range(k,len(nums)):
-            curr=curr+nums[i]-nums[i-k]
-            final=max(final,curr)
-        return final/float(k)
+            curr+=nums[i]-nums[i-k]
+            if curr>maxs:
+                maxs=curr
+        return maxs/float(k)        
