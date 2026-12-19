@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0013-roman-to-integer) |
 | [0036-valid-sudoku](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0041-first-missing-positive) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0013-roman-to-integer) |
 | [0412-fizz-buzz](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0412-fizz-buzz) |
 | [1844-replace-all-digits-with-characters](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/1844-replace-all-digits-with-characters) |
@@ -154,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0219-contains-duplicate-ii](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0219-contains-duplicate-ii) |
 | [0643-maximum-average-subarray-i](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0643-maximum-average-subarray-i) |
 | [1695-maximum-erasure-value](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/1695-maximum-erasure-value) |
