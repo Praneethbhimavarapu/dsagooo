@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0523-continuous-subarray-sum](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0523-continuous-subarray-sum) |
 | [0643-maximum-average-subarray-i](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0643-maximum-average-subarray-i) |
 | [0697-degree-of-an-array](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0697-degree-of-an-array) |
+| [0875-koko-eating-bananas](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0875-koko-eating-bananas) |
 | [0912-sort-an-array](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0912-sort-an-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/1512-number-of-good-pairs) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0162-find-peak-element) |
 | [0367-valid-perfect-square](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0367-valid-perfect-square) |
+| [0875-koko-eating-bananas](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0875-koko-eating-bananas) |
 | [1201-ugly-number-iii](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/1201-ugly-number-iii) |
 ## Divide and Conquer
 |  |
