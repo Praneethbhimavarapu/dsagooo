@@ -7,13 +7,13 @@ class Solution(object):
         """
         left = 1
         right = max(piles)
-        while left <= right:
-            k = left + (right - left) // 2
-            total_hours = 0
+        while left<=right:
+            k=left+(right-left)//2
+            tothours=0
             for pile in piles:
-                hours = (pile + k - 1) // k
-                total_hours += hours
-            if total_hours <= h:
+                hours=(pile+k-1)//k
+                tothours+=hours
+            if tothours<=h:
                 right=k-1     
                 pass
             else:
