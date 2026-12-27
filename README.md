@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/3360-stone-removal-game) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -158,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1920-build-array-from-permutation](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/1920-build-array-from-permutation) |
 | [3360-stone-removal-game](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
