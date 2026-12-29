@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0013-roman-to-integer) |
 | [0070-climbing-stairs](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0070-climbing-stairs) |
 | [0258-add-digits](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0258-add-digits) |
@@ -250,4 +251,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0672-bulb-switcher-ii) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Praneethbhimavarapu/dsagooo/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
